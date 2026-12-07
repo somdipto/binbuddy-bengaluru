@@ -1,0 +1,638 @@
+{
+ "bins": {
+  "wet": {
+   "label": "Wet waste",
+   "bin": "Green bin",
+   "freq": "Daily"
+  },
+  "dry": {
+   "label": "Dry waste",
+   "bin": "Blue bin or reusable dry-waste bag",
+   "freq": "Collected at your dry waste collection centre's schedule (BBMP FAQ says bi-weekly)"
+  },
+  "sanitary": {
+   "label": "Sanitary / reject waste",
+   "bin": "Red bin",
+   "freq": "Daily"
+  },
+  "hazardous": {
+   "label": "Household hazardous waste",
+   "bin": "Store separately; red bin where noted",
+   "freq": "Hand over separately or with sanitary waste as noted"
+  },
+  "ewaste": {
+   "label": "E-waste",
+   "bin": "Separate closed container, handed over with dry waste",
+   "freq": "With dry waste"
+  },
+  "bulky": {
+   "label": "Bulky or debris",
+   "bin": "Not for the household bins",
+   "freq": "Hand over to a Dry Waste Collection Centre or as debris"
+  }
+ },
+ "items": [
+  {
+   "name": "Vegetable and fruit peels",
+   "category": "wet",
+   "keywords": [
+    "peel",
+    "peels",
+    "vegetable",
+    "fruit",
+    "banana",
+    "potato",
+    "onion"
+   ],
+   "prep": "Put in the green bin without a plastic liner (newspaper liner or sawdust is fine). Collected daily.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Wet waste, Q1",
+   "note": ""
+  },
+  {
+   "name": "Tea leaves and coffee grounds",
+   "category": "wet",
+   "keywords": [
+    "tea",
+    "coffee",
+    "grounds",
+    "tea leaves"
+   ],
+   "prep": "Put in the green bin without a plastic liner (newspaper liner or sawdust is fine). Collected daily.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Wet waste, Q1",
+   "note": ""
+  },
+  {
+   "name": "Eggshells",
+   "category": "wet",
+   "keywords": [
+    "egg",
+    "eggshell",
+    "eggshells"
+   ],
+   "prep": "Put in the green bin without a plastic liner (newspaper liner or sawdust is fine). Collected daily.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Wet waste, Q1",
+   "note": ""
+  },
+  {
+   "name": "Bones and fish scales",
+   "category": "wet",
+   "keywords": [
+    "bone",
+    "bones",
+    "fish",
+    "scales",
+    "entrails",
+    "chicken",
+    "mutton"
+   ],
+   "prep": "Put in the green bin without a plastic liner (newspaper liner or sawdust is fine). Collected daily.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Wet waste, Q1",
+   "note": ""
+  },
+  {
+   "name": "Cooked food (veg or non-veg)",
+   "category": "wet",
+   "keywords": [
+    "cooked",
+    "leftover",
+    "leftovers",
+    "rice",
+    "curry",
+    "food",
+    "roti"
+   ],
+   "prep": "Put in the green bin without a plastic liner (newspaper liner or sawdust is fine). Collected daily.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Wet waste, Q1",
+   "note": ""
+  },
+  {
+   "name": "Garden waste",
+   "category": "wet",
+   "keywords": [
+    "garden",
+    "leaves",
+    "grass",
+    "trimmings",
+    "flowers"
+   ],
+   "prep": "Give to BBMP on its specified collection days, or drop at the nearest specified park for composting.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Wet waste, Q6",
+   "note": "Garden waste is collected on specified days, not daily."
+  },
+  {
+   "name": "Pet (dog) poop",
+   "category": "sanitary",
+   "keywords": [
+    "dog poop",
+    "pet poop",
+    "dog",
+    "cat",
+    "poop",
+    "pet waste"
+   ],
+   "prep": "Wrap in newspaper, mark with a red cross, and give daily to BBMP along with wet waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Wet waste, Q5",
+   "note": ""
+  },
+  {
+   "name": "Paper and cardboard",
+   "category": "dry",
+   "keywords": [
+    "paper",
+    "cardboard",
+    "newspaper",
+    "carton",
+    "magazine",
+    "book"
+   ],
+   "prep": "Rinse or wipe off all food residue, dry it, then keep it in the blue dry-waste bag. Collected about twice a week by the dry waste collection centre.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q1",
+   "note": ""
+  },
+  {
+   "name": "Plastic bottles, bags and containers",
+   "category": "dry",
+   "keywords": [
+    "plastic",
+    "bottle",
+    "bag",
+    "container",
+    "packet",
+    "polythene",
+    "wrapper"
+   ],
+   "prep": "Rinse or wipe off all food residue, dry it, then keep it in the blue dry-waste bag. Collected about twice a week by the dry waste collection centre. Any plastic that held food must be rinsed, or washed with soap if oily.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q1, Q7",
+   "note": ""
+  },
+  {
+   "name": "Milk, curd and dosa batter packets",
+   "category": "dry",
+   "keywords": [
+    "milk",
+    "curd",
+    "yoghurt",
+    "dosa",
+    "batter",
+    "sachet",
+    "packet"
+   ],
+   "prep": "Open the packet fully at one end, wash out all residue, dry it, then put it in the dry waste bag.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q6",
+   "note": ""
+  },
+  {
+   "name": "Pizza and cake boxes",
+   "category": "dry",
+   "keywords": [
+    "pizza",
+    "cake",
+    "box",
+    "boxes"
+   ],
+   "prep": "Wipe with a wet kitchen cloth or rinse quickly, let it dry, then put it in the dry waste container.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q4",
+   "note": ""
+  },
+  {
+   "name": "Sauce and pickle bottles",
+   "category": "dry",
+   "keywords": [
+    "sauce",
+    "pickle",
+    "jar",
+    "glass bottle",
+    "bottle"
+   ],
+   "prep": "Rinse thoroughly. Pickle bottles need soap and water because of the oil. No food residue may be left.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q5",
+   "note": ""
+  },
+  {
+   "name": "Juice and tetra packs",
+   "category": "dry",
+   "keywords": [
+    "tetra",
+    "tetrapack",
+    "juice",
+    "carton"
+   ],
+   "prep": "Rinse them, otherwise ants are attracted to the sugar. Dry, then dry waste bag.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q8",
+   "note": ""
+  },
+  {
+   "name": "Biscuit and bread packets",
+   "category": "dry",
+   "keywords": [
+    "biscuit",
+    "bread",
+    "packet",
+    "crumbs"
+   ],
+   "prep": "Shake out all crumbs. If the packet is oily, wash it with soap and water.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q9",
+   "note": ""
+  },
+  {
+   "name": "Metal and glass",
+   "category": "dry",
+   "keywords": [
+    "metal",
+    "tin",
+    "can",
+    "glass",
+    "steel",
+    "aluminium"
+   ],
+   "prep": "Rinse or wipe off all food residue, dry it, then keep it in the blue dry-waste bag. Collected about twice a week by the dry waste collection centre.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q1",
+   "note": ""
+  },
+  {
+   "name": "Thermocol and styrofoam",
+   "category": "dry",
+   "keywords": [
+    "thermocol",
+    "styrofoam",
+    "foam"
+   ],
+   "prep": "Rinse or wipe off all food residue, dry it, then keep it in the blue dry-waste bag. Collected about twice a week by the dry waste collection centre.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q1",
+   "note": ""
+  },
+  {
+   "name": "Rubber, leather and rexine",
+   "category": "dry",
+   "keywords": [
+    "rubber",
+    "leather",
+    "rexine",
+    "belt"
+   ],
+   "prep": "Rinse or wipe off all food residue, dry it, then keep it in the blue dry-waste bag. Collected about twice a week by the dry waste collection centre.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q1",
+   "note": ""
+  },
+  {
+   "name": "Old clothes, shoes, handbags, toys",
+   "category": "dry",
+   "keywords": [
+    "clothes",
+    "shoes",
+    "handbag",
+    "toys",
+    "belt",
+    "fabric"
+   ],
+   "prep": "If still usable, give to an organisation that collects them. If totally unusable or very damaged, it is still dry waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q10",
+   "note": ""
+  },
+  {
+   "name": "Old bed linen, mattress, pillows",
+   "category": "dry",
+   "keywords": [
+    "bed",
+    "linen",
+    "mattress",
+    "pillow",
+    "pillows"
+   ],
+   "prep": "Same as old clothes: donate if usable, otherwise dry waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q11",
+   "note": ""
+  },
+  {
+   "name": "Old crockery and non-stick pans (not broken)",
+   "category": "dry",
+   "keywords": [
+    "crockery",
+    "pan",
+    "non-stick",
+    "plates",
+    "cups"
+   ],
+   "prep": "If not broken, they are recyclable dry waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q13",
+   "note": ""
+  },
+  {
+   "name": "Old taps",
+   "category": "dry",
+   "keywords": [
+    "tap",
+    "taps"
+   ],
+   "prep": "Recyclable dry waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q14",
+   "note": ""
+  },
+  {
+   "name": "Old furniture and broken glass",
+   "category": "bulky",
+   "keywords": [
+    "furniture",
+    "broken glass",
+    "glass table",
+    "table",
+    "chair"
+   ],
+   "prep": "Hand over separately to a Dry Waste Collection Centre. Old furniture can be recycled.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q12",
+   "note": ""
+  },
+  {
+   "name": "Broken sanitary ware",
+   "category": "bulky",
+   "keywords": [
+    "sanitary ware",
+    "toilet",
+    "basin",
+    "commode",
+    "tiles"
+   ],
+   "prep": "This is debris or rubbish (inerts), not dry waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q14",
+   "note": ""
+  },
+  {
+   "name": "Batteries",
+   "category": "ewaste",
+   "keywords": [
+    "battery",
+    "batteries",
+    "cell"
+   ],
+   "prep": "Store in a separate closed container away from moisture with nothing else in it. Hand over with dry waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q16-17",
+   "note": ""
+  },
+  {
+   "name": "Bulbs, tubelights and CFLs",
+   "category": "ewaste",
+   "keywords": [
+    "bulb",
+    "tubelight",
+    "tube light",
+    "cfl",
+    "led"
+   ],
+   "prep": "Store in a separate closed container away from moisture. Hand over with dry waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q16-17",
+   "note": ""
+  },
+  {
+   "name": "Phones, remotes, watches, wires and electronics",
+   "category": "ewaste",
+   "keywords": [
+    "phone",
+    "cellphone",
+    "mobile",
+    "remote",
+    "watch",
+    "wire",
+    "charger",
+    "laptop",
+    "computer",
+    "electronic"
+   ],
+   "prep": "Store in a separate closed container away from moisture. Hand over with dry waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Dry waste, Q16-17",
+   "note": ""
+  },
+  {
+   "name": "Sanitary pads, diapers and bandages",
+   "category": "sanitary",
+   "keywords": [
+    "sanitary",
+    "napkin",
+    "pad",
+    "pads",
+    "diaper",
+    "diapers",
+    "tampon",
+    "bandage",
+    "menstrual"
+   ],
+   "prep": "Wrap in newspaper, mark the wrap with a red cross, and hand over daily in the red bin.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q1-Q2",
+   "note": ""
+  },
+  {
+   "name": "Condoms and soiled cotton",
+   "category": "sanitary",
+   "keywords": [
+    "condom",
+    "cotton",
+    "soiled cotton"
+   ],
+   "prep": "Wrap in newspaper, mark the wrap with a red cross, and hand over daily in the red bin.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q3",
+   "note": ""
+  },
+  {
+   "name": "Waxing strips",
+   "category": "sanitary",
+   "keywords": [
+    "wax",
+    "waxing",
+    "strips"
+   ],
+   "prep": "Wrap in newspaper, mark the wrap with a red cross, and hand over daily in the red bin.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q5",
+   "note": ""
+  },
+  {
+   "name": "Human hair and nails",
+   "category": "sanitary",
+   "keywords": [
+    "hair",
+    "nails",
+    "nail",
+    "haircut"
+   ],
+   "prep": "Wrap in newspaper, mark the wrap with a red cross, and hand over daily in the red bin.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q7",
+   "note": ""
+  },
+  {
+   "name": "Bathroom cleaning brush",
+   "category": "sanitary",
+   "keywords": [
+    "brush",
+    "bathroom brush",
+    "toilet brush"
+   ],
+   "prep": "Wrap in newspaper, mark the wrap with a red cross, and hand over daily in the red bin.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q9",
+   "note": ""
+  },
+  {
+   "name": "Clothes soiled with body fluids",
+   "category": "sanitary",
+   "keywords": [
+    "soiled clothes",
+    "blood",
+    "body fluids",
+    "cloth"
+   ],
+   "prep": "Wrap in newspaper, mark the wrap with a red cross, and hand over daily in the red bin.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q10",
+   "note": ""
+  },
+  {
+   "name": "Razors and blades",
+   "category": "hazardous",
+   "keywords": [
+    "razor",
+    "razors",
+    "blade",
+    "blades"
+   ],
+   "prep": "Treated as household hazardous waste, like used syringes. Store separately and hand over separately.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q4",
+   "note": "The BBMP sanitary-waste page lists razors/blades under sanitary waste; the FAQ calls them household hazardous. Keep them wrapped and separate either way."
+  },
+  {
+   "name": "Used syringes and injections",
+   "category": "hazardous",
+   "keywords": [
+    "syringe",
+    "syringes",
+    "injection",
+    "needle",
+    "needles"
+   ],
+   "prep": "Household hazardous waste. Store in the red bin and hand over daily.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q3",
+   "note": ""
+  },
+  {
+   "name": "Expired medicines",
+   "category": "hazardous",
+   "keywords": [
+    "medicine",
+    "medicines",
+    "expired",
+    "tablet",
+    "tablets",
+    "pills"
+   ],
+   "prep": "Household hazardous waste. Store in the red bin and hand over daily.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q3",
+   "note": "The BBMP sanitary-waste page lists medicines under sanitary waste; the FAQ says household hazardous in a red bin. Both route to the red bin."
+  },
+  {
+   "name": "Thermometers",
+   "category": "hazardous",
+   "keywords": [
+    "thermometer",
+    "mercury"
+   ],
+   "prep": "Household hazardous (biomedical) waste. Store separately from other waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q6",
+   "note": ""
+  },
+  {
+   "name": "Paint and half-used paint cans",
+   "category": "hazardous",
+   "keywords": [
+    "paint",
+    "paint can",
+    "varnish"
+   ],
+   "prep": "Household hazardous waste. Store and hand over separately.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q8",
+   "note": ""
+  },
+  {
+   "name": "Cosmetics",
+   "category": "hazardous",
+   "keywords": [
+    "cosmetic",
+    "cosmetics",
+    "lipstick",
+    "cream",
+    "makeup",
+    "perfume"
+   ],
+   "prep": "Household hazardous waste. Store separately from other categories and give to BBMP along with sanitary waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q11",
+   "note": ""
+  },
+  {
+   "name": "Pesticides, cleaning solutions and mosquito repellents",
+   "category": "hazardous",
+   "keywords": [
+    "pesticide",
+    "insecticide",
+    "cleaner",
+    "cleaning",
+    "phenyl",
+    "mosquito",
+    "repellent",
+    "solvent"
+   ],
+   "prep": "Household hazardous waste. Store separately from other categories and give to BBMP along with sanitary waste.",
+   "source": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+   "ref": "Sanitary waste, Q6, Q11-12",
+   "note": ""
+  },
+  {
+   "name": "Swept dust",
+   "category": "sanitary",
+   "keywords": [
+    "dust",
+    "sweepings",
+    "swept"
+   ],
+   "prep": "The BBMP sanitary-waste page lists swept dust under sanitary waste. Wrap it and send with the red-bin waste.",
+   "source": "https://site.bbmp.gov.in/departmentwebsites/swm/Sanitary%20Waste.html",
+   "ref": "Sanitary waste page, list",
+   "note": ""
+  }
+ ],
+ "sources": {
+  "BBMP FAQ": "https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs",
+  "BBMP sanitary waste": "https://site.bbmp.gov.in/departmentwebsites/swm/Sanitary%20Waste.html"
+ }
+}
