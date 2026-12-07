@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BinBuddy Bengaluru: which bin does this go in?</title>
+<style>
+:root{--g:#1f8a4c;--b:#1c5fb5;--r:#c0392b;--o:#b9770e;--p:#6c3483;--k:#555}
+body{font:16px/1.5 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:16px;color:#1c1c1c}
+h1{margin:.2em 0}small,.muted{color:#666}
+input{width:100%;box-sizing:border-box;padding:12px;font-size:18px;border:2px solid #999;border-radius:8px}
+.card{border-left:8px solid var(--k);background:#f6f6f6;margin:12px 0;padding:10px 14px;border-radius:6px}
+.wet{border-color:var(--g)}.dry{border-color:var(--b)}.sanitary{border-color:var(--r)}.hazardous{border-color:var(--o)}.ewaste{border-color:var(--p)}.bulky{border-color:var(--k)}
+.tag{display:inline-block;font-weight:700}
+button{padding:6px 10px;margin:4px 6px 0 0;border:1px solid #888;border-radius:6px;background:#fff;cursor:pointer}
+.none{background:#fff7e0;border-color:#b9770e}
+table{border-collapse:collapse}td,th{padding:4px 10px;border-bottom:1px solid #ddd;text-align:left}
+</style></head><body>
+<h1>BinBuddy Bengaluru</h1>
+<p class="muted">Type an item. The answer comes from BBMP's published segregation guidance, with the source shown. If the item is not in that guidance, it says so instead of guessing.</p>
+<input id="q" placeholder="e.g. milk packet, banana peel, old battery" autofocus autocomplete="off">
+<div id="out"></div>
+<h2>Your household tally</h2>
+<p class="muted">Tap "Log it" when you sort something. Stored only in this browser. Use it for a two-week audit: compare how many items you were unsure about in week 1 vs week 2.</p>
+<table id="tally"></table>
+<p><button id="reset">Reset tally</button></p>
+<p class="muted">Sources: <a href="https://apps.bbmpgov.in/SWM/Home/Forms/PublicInformation.aspx?page=FAQs">BBMP SWM FAQs</a>, <a href="https://site.bbmp.gov.in/departmentwebsites/swm/Sanitary%20Waste.html">BBMP sanitary waste page</a>. Unofficial student project, not affiliated with BBMP. Rules may change; check with your ward team.</p>
+<script src="classify.js"></script>
+<script>
+let DATA=null;
+const out=document.getElementById('out'),q=document.getElementById('q');
+const KEY='binbuddy_tally_v1';
+const tally=()=>JSON.parse(localStorage.getItem(KEY)||'{"logged":{},"unknown":0}');
+const save=t=>localStorage.setItem(KEY,JSON.stringify(t));
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function render(){
+  const v=q.value; if(!DATA){out.textContent='Loading...';return}
+  if(!v.trim()){out.innerHTML='';return}
+  const res=BinBuddy.classify(v,DATA);
+  if(!res.length){out.innerHTML='<div class="card none"><b>Not in the BBMP guidance I have.</b> I will not guess. Check with your ward team or your dry waste collection centre.<br><button id="unk">Log as unsure</button></div>';
+    document.getElementById('unk').onclick=()=>{const t=tally();t.unknown++;save(t);renderTally()};return}
+  out.innerHTML=res.map((r,i)=>{const it=r.item,b=DATA.bins[it.category];
+    return `<div class="card ${it.category}"><span class="tag">${esc(b.label)}</span> &middot; ${esc(b.bin)}<br><b>${esc(it.name)}</b><br>${esc(it.prep)}<br><small>When: ${esc(b.freq)}</small>${it.note?`<br><small>Note: ${esc(it.note)}</small>`:''}<br><small>Source: <a href="${esc(it.source)}">BBMP, ${esc(it.ref)}</a></small><br><button data-i="${i}">Log it</button></div>`}).join('');
+  out.querySelectorAll('button[data-i]').forEach(b=>b.onclick=()=>{const it=res[+b.dataset.i].item,t=tally();t.logged[it.category]=(t.logged[it.category]||0)+1;save(t);renderTally()});
+}
+function renderTally(){
+  const t=tally();let rows='';
+  for(const k in DATA.bins)rows+=`<tr><td>${esc(DATA.bins[k].label)}</td><td>${t.logged[k]||0}</td></tr>`;
+  rows+=`<tr><td>Unsure (not in guidance)</td><td>${t.unknown}</td></tr>`;
+  document.getElementById('tally').innerHTML='<tr><th>Bin</th><th>Items logged</th></tr>'+rows;
+}
+document.getElementById('reset').onclick=()=>{save({logged:{},unknown:0});renderTally()};
+q.addEventListener('input',render);
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;renderTally();render()}).catch(()=>{out.textContent='Could not load data.json'});
+</script></body></html>
